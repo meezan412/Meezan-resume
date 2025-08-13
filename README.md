@@ -91,12 +91,5 @@
         <li>Leadership & Teamwork – Collaborated on AI-based group projects in college</li>
     </ul>
 </div>
-
 </body>
 </html>
-
-This version keeps the same structure as your LaTeX résumé but is fully responsive for browsers.
-
-If you want, I can also make it two-column HTML with a modern sidebar so it looks like a professional LinkedIn-style résumé online. That would make it stand out more visually.
-
-
